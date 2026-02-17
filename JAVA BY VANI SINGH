@@ -1,0 +1,41 @@
+ Q1-public class AgeOfHarry {
+    public static void main(String[] args) {
+        
+        int birthYear = 2000;
+        int currentYear = 2024;
+        int age;
+
+        age = currentYear - birthYear;
+
+        System.out.println("Harry's age in 2024 is " + age);
+    }
+}                                                                     
+
+Q2-public class AveragePCM {
+    public static void main(String[] args) {
+        
+        int maths = 94;
+        int physics = 95;
+        int chemistry = 96;
+        
+        double average;
+
+        average = (maths + physics + chemistry) / 3.0;
+
+        System.out.println("Sam’s average mark in PCM is " + average + "%");
+    }
+}
+
+
+  Q3-public class KmToMiles {
+    public static void main(String[] args) {
+        
+        double kilometers = 10.8;
+        double miles;
+        
+        // 1 km = 1.6 miles
+        miles = kilometers * 1.6;
+
+        System.out.println("The distance " + kilometers + " km in miles is " + miles);
+    }
+}
